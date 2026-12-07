@@ -13,21 +13,27 @@ package, with artifacts served either from my home LAN CDN
 mup repo add https://raw.githubusercontent.com/Melieahs/mup-personal/main
 ```
 
-Artifacts on the LAN CDN are served over plain HTTP, which mup refuses by default.
-Opt in in `~/.mup/config.json`:
+Artifacts on the LAN CDN are served over plain HTTP. Since mup 0.4.1 there is
+nothing to configure: the install prompt lists the plain-HTTP URL and asks for
+confirmation.
 
-```json
-{
-  "schemaVersion": 1,
-  "install": { "dir": "~/Applications" },
-  "repos": [],
-  "security": { "allowInsecureHttp": true }
-}
+```sh
+mup install chrome-discrete-gpu
+# The following packages will be installed: chrome-discrete-gpu (158.0.8127.108)
+# Note: these artifacts are downloaded over plain HTTP (sha256 is still verified):
+#   chrome-discrete-gpu http://192.168.1.2:8090/artifacts/Chrome-158.0.8127.108-discrete-gpu.zip
+# Do you want to continue? [Y/n]
 ```
 
-Only enable this for sources you trust: the manifest itself still comes from this
-GitHub repository over HTTPS, and every artifact is verified against its
-`sha256` before installation.
+Answer `y` (or press Return) to allow it for that run; `n` aborts with exit 5
+before any download. `-y`/`--json` count as confirmation for scripts.
+
+`security.allowInsecureHttp` in `~/.mup/config.json` still exists for fully
+non-interactive setups, but normal use does not need it.
+
+Regardless of how it is allowed, the manifest itself comes from this GitHub
+repository over HTTPS and every artifact is verified against its `sha256`
+before installation.
 
 ## Packages
 
