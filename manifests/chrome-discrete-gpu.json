@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "chrome-discrete-gpu",
+  "name": "Google Chrome (discrete GPU)",
+  "version": "158.0.8127.108",
+  "description": "Google Chrome build configured for discrete-GPU rendering (personal build).",
+  "homepage": "https://www.google.com/chrome/",
+  "license": "Proprietary",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "http://192.168.1.2:8090/artifacts/Chrome-158.0.8127.108-discrete-gpu.zip",
+      "sha256": "c85fff85c82c044841093d1a48cf9d653fbfd802ddbb409da78475a0f49a3edf",
+      "size": 377829424,
+      "arch": [
+        "x86_64"
+      ],
+      "bundleId": "com.google.Chrome",
+      "bundleName": "Google Chrome.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Google Chrome.app"
+      }
+    }
+  ],
+  "os": {
+    "min": "13.0"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "notes": "Served from the home LAN CDN over plain HTTP; installing needs security.allowInsecureHttp=true in ~/.mup/config.json. Integrity is checked against the sha256 above."
+}
