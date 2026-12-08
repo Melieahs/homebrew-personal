@@ -1,0 +1,35 @@
+{
+  "artifacts" : [
+    {
+      "arch" : [
+        "x86_64"
+      ],
+      "bundleId" : "com.google.Chrome",
+      "bundleName" : "Google Chrome.app",
+      "format" : "zip",
+      "install" : {
+        "dir" : "~\/Applications",
+        "scope" : "user",
+        "target" : "Google Chrome.app"
+      },
+      "sha256" : "c85fff85c82c044841093d1a48cf9d653fbfd802ddbb409da78475a0f49a3edf",
+      "size" : 377829424,
+      "type" : "app",
+      "url" : "http:\/\/192.168.1.2:8090\/artifacts\/Chrome-158.0.8127.108-discrete-gpu.zip"
+    }
+  ],
+  "description" : "Google Chrome build configured for discrete-GPU rendering (personal build).",
+  "homepage" : "https:\/\/www.google.com\/chrome\/",
+  "id" : "mup-gen-smoke",
+  "license" : "Proprietary",
+  "name" : "mup-gen smoke",
+  "notes" : "Served from the home LAN CDN over plain HTTP; installing needs security.allowInsecureHttp=true in ~\/.mup\/config.json. Integrity is checked against the sha256 above.",
+  "os" : {
+    "min" : "13.0"
+  },
+  "schemaVersion" : 1,
+  "update" : {
+    "strategy" : "managed"
+  },
+  "version" : "158.0.8127.108"
+}
