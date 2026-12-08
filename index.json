@@ -1,16 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:16:00.000Z",
-  "arch": "x86_64",
   "packages": [
     {
       "id": "chrome-discrete-gpu",
       "name": "Google Chrome (discrete GPU)",
       "version": "158.0.8127.108",
-      "manifest": "manifests/chrome-discrete-gpu.json",
-      "download": {
-        "format": "zip"
-      }
+      "manifest": "manifests/chrome-discrete-gpu.json"
+    },
+    {
+      "id": "feschber-lan-mouse",
+      "name": "Lan Mouse",
+      "version": "0.11.0",
+      "manifest": "manifests/feschber-lan-mouse.json"
+    },
+    {
+      "id": "ghostty-tb",
+      "name": "Ghostty",
+      "version": "1.4.1-touchbar",
+      "manifest": "manifests/ghostty-tb.json"
+    },
+    {
+      "id": "notadep-smartdock",
+      "name": "SmartDock",
+      "version": "2.1.0",
+      "manifest": "manifests/notadep-smartdock.json"
     }
   ]
 }
