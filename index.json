@@ -20,12 +20,6 @@
       "manifest": "manifests/ghostty-tb.json"
     },
     {
-      "id": "mup-gen-smoke",
-      "name": "mup-gen smoke",
-      "version": "158.0.8127.108",
-      "manifest": "manifests/mup-gen-smoke.json"
-    },
-    {
       "id": "notadep-smartdock",
       "name": "SmartDock",
       "version": "2.1.0",
