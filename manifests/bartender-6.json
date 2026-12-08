@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "bartender-6",
+  "name": "Bartender 6",
+  "version": "6.6.2",
+  "description": "macos menubar tool",
+  "vendor": "com",
+  "upstream": {
+    "source": "local-app",
+    "ref": "Bartender 6.app",
+    "url": "https://psv4.vkuserphoto.ru/s/v1/d2/lSzT98-wdjYiIAP3nlcB5ggaUUGaVnAIq9pxOycjK9Ntu8xe1VFTtSDnLIxRE_r6-um_3XDRSN9XCXs7BGK9_v2eIwLk2iTJ45As-duBeW3byRNeWCT-24if49vy1YCPVf5yzMczicdw/Bartender_6_6_2_EDiSO.iso",
+    "syncedAt": "2026-12-08T16:45:04.070Z"
+  },
+  "os": {
+    "min": "14.0",
+    "arch": [
+      "universal"
+    ]
+  },
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "iso",
+      "url": "https://psv4.vkuserphoto.ru/s/v1/d2/lSzT98-wdjYiIAP3nlcB5ggaUUGaVnAIq9pxOycjK9Ntu8xe1VFTtSDnLIxRE_r6-um_3XDRSN9XCXs7BGK9_v2eIwLk2iTJ45As-duBeW3byRNeWCT-24if49vy1YCPVf5yzMczicdw/Bartender_6_6_2_EDiSO.iso",
+      "arch": [
+        "universal"
+      ],
+      "bundleId": "com.surteesstudios.Bartender",
+      "bundleName": "Bartender 6.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications"
+      }
+    }
+  ],
+  "update": {
+    "strategy": "self"
+  },
+  "uninstall": {
+    "bundleIds": [
+      "com.surteesstudios.Bartender"
+    ]
+  },
+  "notes": "sha256 未提供；update.strategy 为 manual",
+  "provenance": {
+    "converter": {
+      "name": "mup-gen",
+      "version": "0.2.4",
+      "protocol": 1
+    },
+    "convertedAt": "2026-12-08T16:45:04.070Z",
+    "sourceRepo": "local-app"
+  }
+}
