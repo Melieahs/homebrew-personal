@@ -20,7 +20,7 @@
   "artifacts": [
     {
       "type": "app",
-      "format": "zip",
+      "format": "dmg",
       "url": "https://iso.liveupdate.fnnas.com/pc/fn-sync_0.2.3_x86_64.dmg?sign=63642bf17a34dc25d723e396b71307cf&t=1796744848",
       "arch": [
         "x86_64"
@@ -41,7 +41,7 @@
       "com.fn-sync-client.app"
     ]
   },
-  "notes": "sha256 未提供；update.strategy 为 manual",
+  "notes": "sha256 未提供；artifact.format 已按 URL 的 .dmg 后缀修正（GUI 0.2.2 起本地拖入会自己推断）",
   "provenance": {
     "converter": {
       "name": "mup-gen",
