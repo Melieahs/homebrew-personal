@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "id": "fn-sync",
+  "name": "飞牛同步",
+  "version": "0.2.3",
+  "description": "飞牛同步",
+  "vendor": "com",
+  "upstream": {
+    "source": "local-app",
+    "ref": "飞牛同步.app",
+    "url": "https://iso.liveupdate.fnnas.com/pc/fn-sync_0.2.3_x86_64.dmg?sign=63642bf17a34dc25d723e396b71307cf&t=1796744848",
+    "syncedAt": "2026-12-08T15:19:22.434Z"
+  },
+  "os": {
+    "min": "10.14",
+    "arch": [
+      "x86_64"
+    ]
+  },
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://iso.liveupdate.fnnas.com/pc/fn-sync_0.2.3_x86_64.dmg?sign=63642bf17a34dc25d723e396b71307cf&t=1796744848",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleId": "com.fn-sync-client.app",
+      "bundleName": "飞牛同步.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications"
+      }
+    }
+  ],
+  "update": {
+    "strategy": "managed"
+  },
+  "uninstall": {
+    "bundleIds": [
+      "com.fn-sync-client.app"
+    ]
+  },
+  "notes": "sha256 未提供；update.strategy 为 manual",
+  "provenance": {
+    "converter": {
+      "name": "mup-gen",
+      "version": "0.2.1",
+      "protocol": 1
+    },
+    "convertedAt": "2026-12-08T15:19:22.434Z",
+    "sourceRepo": "local-app"
+  }
+}
