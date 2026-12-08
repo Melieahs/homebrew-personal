@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "ghostty-tb",
+  "name": "Ghostty",
+  "version": "1.4.1-touchbar",
+  "description": "👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
+  "homepage": "https://github.com/Melieahs/ghostty",
+  "license": "MIT",
+  "vendor": "com",
+  "upstream": {
+    "source": "github",
+    "ref": "Melieahs/ghostty",
+    "url": "https://github.com/Melieahs/ghostty",
+    "syncedAt": "2026-12-08T05:31:57.000Z"
+  },
+  "os": {
+    "min": "13.0",
+    "arch": [
+      "universal"
+    ]
+  },
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Melieahs/ghostty/releases/download/v1.4.1-touchbar/Ghostty-1.4.1-touchbar-macos-x86_64.zip",
+      "sha256": "42482b4bf1d08ebe0a2ea10b0509f54689dbf7639b12cd86c744ef862ee028aa",
+      "size": 33806819,
+      "arch": [
+        "universal"
+      ],
+      "bundleId": "com.mitchellh.ghostty.touchbar",
+      "bundleName": "Ghostty.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications"
+      }
+    }
+  ],
+  "update": {
+    "strategy": "managed"
+  },
+  "uninstall": {
+    "bundleIds": [
+      "com.mitchellh.ghostty.touchbar"
+    ]
+  },
+  "provenance": {
+    "converter": {
+      "name": "mup-gen",
+      "version": "0.1.0",
+      "protocol": 1
+    },
+    "convertedAt": "2026-12-08T05:56:35.573Z",
+    "sourceRepo": "github:Melieahs/ghostty"
+  }
+}
