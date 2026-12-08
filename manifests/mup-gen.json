@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "id": "mup-gen",
   "name": "mup-gen",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "homepage": "https://github.com/Melieahs/mup",
   "vendor": "dev",
   "upstream": {
     "source": "github",
     "ref": "Melieahs/mup",
     "url": "https://github.com/Melieahs/mup",
-    "syncedAt": "2026-12-08T16:39:35.000Z"
+    "syncedAt": "2026-12-08T17:21:26.000Z"
   },
   "os": {
     "min": "14.0",
@@ -21,9 +21,9 @@
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/Melieahs/mup/releases/download/v0.10.1/mup-gen-0.2.4-darwin-x64.zip",
-      "sha256": "c8f7ea3e6ee2b15bb3ab72920b681a2ec0b1087a9d1617da186ee073fb5a5ecd",
-      "size": 547468,
+      "url": "https://github.com/Melieahs/mup/releases/download/v0.11.0/mup-gen-0.2.5-darwin-x64.zip",
+      "sha256": "1922836f4f43ef2eb04a040df5d7e80dec7849eb97dfb198c300844b63e29905",
+      "size": 574259,
       "arch": [
         "x86_64"
       ],
@@ -46,10 +46,10 @@
   "provenance": {
     "converter": {
       "name": "mup-gen",
-      "version": "0.2.1",
+      "version": "0.2.4",
       "protocol": 1
     },
-    "convertedAt": "2026-12-08T16:42:16.641Z",
+    "convertedAt": "2026-12-08T17:30:16.598Z",
     "sourceRepo": "github:Melieahs/mup"
   }
 }
