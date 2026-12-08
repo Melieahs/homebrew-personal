@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "notadep-smartdock",
+  "name": "SmartDock",
+  "version": "2.1.0",
+  "description": "macOS menu bar app that hides the Dock when a window is filled or tiled, giving laptop screens the full height. The window slides under the Dock as it hides, like a built-in feature.",
+  "homepage": "https://github.com/NotAdep/SmartDock",
+  "license": "MIT",
+  "vendor": "com",
+  "upstream": {
+    "source": "github",
+    "ref": "NotAdep/SmartDock",
+    "url": "https://github.com/NotAdep/SmartDock",
+    "syncedAt": "2026-10-20T18:04:58.000Z"
+  },
+  "os": {
+    "min": "13.0",
+    "arch": [
+      "universal"
+    ]
+  },
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/NotAdep/SmartDock/releases/download/v2.1.0/SmartDock-2.1.0.dmg",
+      "sha256": "3aea226f0b26378bf37a3e0e6c312a490701554067d0fc53a4ac03dc5db0a328",
+      "size": 572965,
+      "arch": [
+        "universal"
+      ],
+      "bundleId": "com.notadep.SmartDock",
+      "bundleName": "inspected.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications"
+      }
+    }
+  ],
+  "update": {
+    "strategy": "managed"
+  },
+  "uninstall": {
+    "bundleIds": [
+      "com.notadep.SmartDock"
+    ]
+  },
+  "provenance": {
+    "converter": {
+      "name": "mup-gen",
+      "version": "0.1.0",
+      "protocol": 1
+    },
+    "convertedAt": "2026-12-07T15:52:56.132Z",
+    "sourceRepo": "github:NotAdep/SmartDock"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "feschber-lan-mouse",
+  "name": "Lan Mouse",
+  "version": "0.11.0",
+  "description": "mouse & keyboard sharing via LAN",
+  "homepage": "https://github.com/feschber/lan-mouse",
+  "license": "GPL-3.0",
+  "vendor": "de",
+  "upstream": {
+    "source": "github",
+    "ref": "feschber/lan-mouse",
+    "url": "https://github.com/feschber/lan-mouse",
+    "syncedAt": "2026-06-12T13:41:27.000Z"
+  },
+  "os": {
+    "arch": [
+      "x86_64"
+    ]
+  },
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/feschber/lan-mouse/releases/download/v0.11.0/lan-mouse-macos-intel.zip",
+      "sha256": "d24c38ccf50061ab710826003c19d10e1243415ffa18f421d4498b2b858c8b64",
+      "size": 15918141,
+      "arch": [
+        "x86_64"
+      ],
+      "bundleId": "de.feschber.LanMouse",
+      "bundleName": "Lan Mouse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications"
+      }
+    }
+  ],
+  "update": {
+    "strategy": "managed"
+  },
+  "uninstall": {
+    "bundleIds": [
+      "de.feschber.LanMouse"
+    ]
+  },
+  "provenance": {
+    "converter": {
+      "name": "mup-gen",
+      "version": "0.1.0",
+      "protocol": 1
+    },
+    "convertedAt": "2026-12-08T05:52:44.893Z",
+    "sourceRepo": "github:feschber/lan-mouse"
+  }
+}
