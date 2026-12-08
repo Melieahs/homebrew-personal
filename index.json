@@ -1,41 +1,41 @@
 {
-  "packages" : [
+  "schemaVersion": 1,
+  "packages": [
     {
-      "id" : "chrome-discrete-gpu",
-      "manifest" : "manifests\/chrome-discrete-gpu.json",
-      "name" : "Google Chrome (discrete GPU)",
-      "version" : "158.0.8127.108"
+      "id": "chrome-discrete-gpu",
+      "name": "Google Chrome (discrete GPU)",
+      "version": "158.0.8127.108",
+      "manifest": "manifests/chrome-discrete-gpu.json"
     },
     {
-      "id" : "feschber-lan-mouse",
-      "manifest" : "manifests\/feschber-lan-mouse.json",
-      "name" : "Lan Mouse",
-      "version" : "0.11.0"
+      "id": "feschber-lan-mouse",
+      "name": "Lan Mouse",
+      "version": "0.11.0",
+      "manifest": "manifests/feschber-lan-mouse.json"
     },
     {
-      "id" : "ghostty-tb",
-      "manifest" : "manifests\/ghostty-tb.json",
-      "name" : "Ghostty",
-      "version" : "1.4.1-touchbar"
+      "id": "ghostty-tb",
+      "name": "Ghostty",
+      "version": "1.4.1-touchbar",
+      "manifest": "manifests/ghostty-tb.json"
     },
     {
-      "id" : "melieahs-mup",
-      "manifest" : "manifests\/melieahs-mup.json",
-      "name" : "mup-gen",
-      "version" : "0.2.1"
+      "id": "melieahs-mup",
+      "name": "mup-gen",
+      "version": "0.2.1",
+      "manifest": "manifests/melieahs-mup.json"
     },
     {
-      "id" : "notadep-smartdock",
-      "manifest" : "manifests\/notadep-smartdock.json",
-      "name" : "SmartDock",
-      "version" : "2.1.0"
+      "id": "notadep-smartdock",
+      "name": "SmartDock",
+      "version": "2.1.0",
+      "manifest": "manifests/notadep-smartdock.json"
     },
     {
-      "id" : "wiliwili",
-      "manifest" : "manifests\/wiliwili.json",
-      "name" : "喴哩喴哩",
-      "version" : "1.6.0"
+      "id": "wiliwili",
+      "name": "喴哩喴哩",
+      "version": "1.6.0",
+      "manifest": "manifests/wiliwili.json"
     }
-  ],
-  "schemaVersion" : 1
+  ]
 }
