@@ -30,7 +30,7 @@
         "universal"
       ],
       "bundleId": "com.notadep.SmartDock",
-      "bundleName": "inspected.app",
+      "bundleName": "SmartDock.app",
       "install": {
         "scope": "user",
         "dir": "~/Applications"
