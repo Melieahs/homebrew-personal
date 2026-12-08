@@ -9,7 +9,7 @@
     "source": "local-app",
     "ref": "Bartender 6.app",
     "url": "https://psv4.vkuserphoto.ru/s/v1/d2/lSzT98-wdjYiIAP3nlcB5ggaUUGaVnAIq9pxOycjK9Ntu8xe1VFTtSDnLIxRE_r6-um_3XDRSN9XCXs7BGK9_v2eIwLk2iTJ45As-duBeW3byRNeWCT-24if49vy1YCPVf5yzMczicdw/Bartender_6_6_2_EDiSO.iso",
-    "syncedAt": "2026-12-08T16:45:04.070Z"
+    "syncedAt": "2026-12-08T16:47:02.361Z"
   },
   "os": {
     "min": "14.0",
@@ -20,7 +20,7 @@
   "artifacts": [
     {
       "type": "app",
-      "format": "iso",
+      "format": "dmg",
       "url": "https://psv4.vkuserphoto.ru/s/v1/d2/lSzT98-wdjYiIAP3nlcB5ggaUUGaVnAIq9pxOycjK9Ntu8xe1VFTtSDnLIxRE_r6-um_3XDRSN9XCXs7BGK9_v2eIwLk2iTJ45As-duBeW3byRNeWCT-24if49vy1YCPVf5yzMczicdw/Bartender_6_6_2_EDiSO.iso",
       "arch": [
         "universal"
@@ -48,7 +48,7 @@
       "version": "0.2.4",
       "protocol": 1
     },
-    "convertedAt": "2026-12-08T16:45:04.070Z",
+    "convertedAt": "2026-12-08T16:47:02.361Z",
     "sourceRepo": "local-app"
   }
 }
