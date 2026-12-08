@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "qspace-pro",
+  "name": "QSpace Pro",
+  "version": "7.0.4",
+  "vendor": "com",
+  "upstream": {
+    "source": "local-app",
+    "ref": "QSpace Pro.app",
+    "url": "https://psv4.vkuserphoto.ru/s/v1/d2/KklMv4wWUnMo3X_EMmgjrnpgZMfdwUreopMWWD4XUlSzZSUOyYpLqfFIPBe8xb04n7KvsOSLkV2ea4rQaurMFkxgyfgHFf3lv_Cg_e6OCJfHjwzBRQrgqem2HZUc-41HnStTHOiHaQnD/QSpace_Pro_7_0_4.iso",
+    "syncedAt": "2026-12-08T11:24:36.965Z"
+  },
+  "os": {
+    "min": "10.15",
+    "arch": [
+      "universal"
+    ]
+  },
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://psv4.vkuserphoto.ru/s/v1/d2/KklMv4wWUnMo3X_EMmgjrnpgZMfdwUreopMWWD4XUlSzZSUOyYpLqfFIPBe8xb04n7KvsOSLkV2ea4rQaurMFkxgyfgHFf3lv_Cg_e6OCJfHjwzBRQrgqem2HZUc-41HnStTHOiHaQnD/QSpace_Pro_7_0_4.iso",
+      "arch": [
+        "universal"
+      ],
+      "bundleId": "com.jinghaoshe.qspace.pro",
+      "bundleName": "QSpace Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications"
+      }
+    }
+  ],
+  "update": {
+    "strategy": "managed"
+  },
+  "uninstall": {
+    "bundleIds": [
+      "com.jinghaoshe.qspace.pro"
+    ]
+  },
+  "notes": "sha256 未提供；update.strategy 为 manual",
+  "provenance": {
+    "converter": {
+      "name": "mup-gen",
+      "version": "0.2.1",
+      "protocol": 1
+    },
+    "convertedAt": "2026-12-08T11:24:36.965Z",
+    "sourceRepo": "local-app"
+  }
+}
