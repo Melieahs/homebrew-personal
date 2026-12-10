@@ -1,0 +1,29 @@
+name: cask-audit
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    name: Audit casks
+    runs-on: macos-15-intel
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Tap the checkout
+        run: |
+          brew tap Melieahs/personal "file://$GITHUB_WORKSPACE"
+          brew trust Melieahs/personal
+
+      - name: Audit
+        run: brew audit --cask --strict chrome-discrete-gpu
+
+      - name: Style
+        run: brew style --cask chrome-discrete-gpu
