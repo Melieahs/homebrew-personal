@@ -6,6 +6,7 @@ Personal Homebrew tap for casks maintained by [Melieahs](https://github.com/Meli
 
 ```sh
 brew tap Melieahs/personal
+brew trust Melieahs/personal   # Homebrew 7 requires trusting third-party taps
 brew install --cask chrome-discrete-gpu
 ```
 
