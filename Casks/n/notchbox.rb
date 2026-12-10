@@ -1,6 +1,6 @@
 cask "notchbox" do
   version "1.1.75"
-  sha256 "b69f91b0e1746e0e44bd908cb0fec9a1589d6649f5201e469addc601ff8c14cc"
+  sha256 "c4f6005607c0e75f850dfa5a9256a10203d259ab933ba3ebf6c2138d328f3d8d"
 
   url "https://github.com/Melieahs/homebrew-personal/releases/download/v#{version}/NotchBox-#{version}.dmg"
   name "NotchBox"

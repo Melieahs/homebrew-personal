@@ -25,6 +25,7 @@ brew install --cask --force chrome-discrete-gpu
 | `ghostty-tb` | 1.4.1-touchbar | Personal Ghostty build with Touch Bar support. Conflicts with the `ghostty` cask. |
 | `mup-gen` | 0.2.5 | Last published mup manifest generator; mup itself is discontinued. |
 | `notadep-smartdock` | 2.1.0 | SmartDock, hides the Dock for filled or tiled windows. |
+| `notchbox` | 1.1.75 | NotchBox, a notch utility with music, calendar, reminders and a camera mirror (universal, unsigned). |
 | `wiliwili` | 1.6.0 | Third-party Bilibili client (Intel). |
 
 Artifacts are published as GitHub Release assets; each cask pins the SHA-256.
