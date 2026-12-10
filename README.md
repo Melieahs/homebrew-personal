@@ -21,6 +21,11 @@ brew install --cask --force chrome-discrete-gpu
 | Cask | Version | Notes |
 | --- | --- | --- |
 | `chrome-discrete-gpu` | 158.0.8127.108 | Repacked Chrome that forces the discrete GPU. Replaces `/Applications/Google Chrome.app`, shares the existing profile, automatic updates disabled. |
+| `feschber-lan-mouse` | 0.11.0 | Lan Mouse, mouse/keyboard sharing over the LAN (Intel). |
+| `ghostty-tb` | 1.4.1-touchbar | Personal Ghostty build with Touch Bar support. Conflicts with the `ghostty` cask. |
+| `mup-gen` | 0.2.5 | Last published mup manifest generator; mup itself is discontinued. |
+| `notadep-smartdock` | 2.1.0 | SmartDock, hides the Dock for filled or tiled windows. |
+| `wiliwili` | 1.6.0 | Third-party Bilibili client (Intel). |
 
 Artifacts are published as GitHub Release assets; each cask pins the SHA-256.
 

@@ -23,7 +23,7 @@ jobs:
           brew trust Melieahs/personal
 
       - name: Audit
-        run: brew audit --cask --strict chrome-discrete-gpu
+        run: brew audit --cask --strict --tap Melieahs/personal
 
       - name: Style
-        run: brew style --cask chrome-discrete-gpu
+        run: brew style Melieahs/personal
