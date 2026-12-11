@@ -1,6 +1,6 @@
 cask "ghostty-tb" do
   version "1.4.1-touchbar"
-  sha256 "42482b4bf1d08ebe0a2ea10b0509f54689dbf7639b12cd86c744ef862ee028aa"
+  sha256 "3f59be8c510ad2df50389893f4518719d62af7504fdcc6740b2051b0bd5e9bc4"
 
   url "https://github.com/Melieahs/ghostty/releases/download/v#{version}/Ghostty-#{version}-macos-x86_64.zip"
   name "Ghostty (Touch Bar build)"
