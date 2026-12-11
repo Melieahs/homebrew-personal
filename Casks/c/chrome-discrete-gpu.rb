@@ -2,7 +2,7 @@ cask "chrome-discrete-gpu" do
   version "158.0.8127.108"
   sha256 "c85fff85c82c044841093d1a48cf9d653fbfd802ddbb409da78475a0f49a3edf"
 
-  url "https://github.com/Melieahs/homebrew-personal/releases/download/v#{version}/Chrome-#{version}-discrete-gpu.zip"
+  url "https://github.com/Melieahs/homebrew-personal/releases/download/v#{version}/pkg-158.0.8127.108-j5xhssg8ew.zip"
   name "Google Chrome (discrete GPU)"
   desc "Google Chrome repacked to force discrete-GPU rendering"
   homepage "https://www.google.com/chrome/"
