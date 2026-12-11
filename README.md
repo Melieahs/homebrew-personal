@@ -18,14 +18,6 @@ brew install --cask --force chrome-discrete-gpu
 
 Artifacts are published as GitHub Release assets; each cask pins the SHA-256.
 
-## Restore upstream Chrome
-
-```sh
-brew uninstall --cask chrome-discrete-gpu
-brew install --cask google-chrome
-```
-
-Your Chrome profile under `~/Library/Application Support/Google/Chrome` is not touched.
 
 ## Layout
 
