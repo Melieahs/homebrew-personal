@@ -7,17 +7,7 @@ Personal Homebrew tap for casks maintained by [Melieahs](https://github.com/Meli
 ```sh
 brew tap Melieahs/personal
 brew trust Melieahs/personal   # Homebrew 7 requires trusting third-party taps
-brew install --cask chrome-discrete-gpu
 ```
-
-When `Google Chrome.app` already exists, the cask replaces it:
-
-```sh
-brew install --cask --force chrome-discrete-gpu
-```
-
-Artifacts are published as GitHub Release assets; each cask pins the SHA-256.
-
 
 ## Layout
 
@@ -25,9 +15,3 @@ Artifacts are published as GitHub Release assets; each cask pins the SHA-256.
 Casks/c/<token>.rb     # Homebrew casks
 archive/               # retired mup source files (reference only)
 ```
-
-## History
-
-This repository was formerly `mup-personal`, a package source for the mup package
-manager. mup is no longer maintained, so the repository is now a Homebrew cask tap.
-The old source files are kept under `archive/`.
