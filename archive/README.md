@@ -19,6 +19,7 @@ They are kept for reference only and are no longer updated.
 | `mup-gen` | Converted to `Casks/m/mup-gen.rb` |
 | `notadep-smartdock` | Converted to `Casks/n/notadep-smartdock.rb` |
 | `wiliwili` | Converted to `Casks/w/wiliwili.rb` |
+| `bartender-6` | Converted to `Casks/b/bartender-6.rb` |
 | `fn-sync` | Not converted: the signed download URL has expired and the manifest has no `sha256` |
 | `mup` | Not converted: duplicate of the `mup-gen` artifact under a stale id |
-| `bartender-6`, `qspace-pro`, `qspace-crack` | Not converted: these point to ISO repacks of commercial software and are not republished here |
+| `qspace-pro`, `qspace-crack` | Not converted |
